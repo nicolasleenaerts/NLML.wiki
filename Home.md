@@ -9,3 +9,5 @@ Looking for information on how you can use the scripts? Well you can find that i
 2. [Elastic Net](https://github.com/mikojeske/NLML/wiki/Elastic-Net-Wrappers)
 
 3. [Ensemble Learning](https://github.com/mikojeske/NLML/wiki/Ensemble-Learning)
+
+4. [Null models](https://github.com/mikojeske/NLML/wiki/Null-models)
