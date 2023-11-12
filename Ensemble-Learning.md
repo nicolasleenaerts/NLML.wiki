@@ -7,7 +7,7 @@ The combineModels function uses a gradient descent algorithm to find a set of we
 
 * models
 
-A list of prediction models for which the weights will be found
+A list of prediction models for which the weights will be found.
 
 * outcome
 
@@ -15,7 +15,7 @@ A vector including the values for the outcome.
 
 * predictors
 
-A data frame including the values for the predictors.
+A dataframe including the values for the predictors.
 
 * learning_rate
 
@@ -41,3 +41,24 @@ A value the gradient descent algorithm starts with as bias.
 * method
 
 A string ('logistic' or 'combination'), indicating whether a bias should be included in the models (i.e., 'logistic') or not (i.e.,'combination')
+
+## predictModels
+The predictModels function uses the output of the combineModels function to predict an outcome based on new data. It can do so with a sigmoid function (i.e., logistic regression), or by taking the weighted average.
+
+### Arguments
+
+* combineModels
+
+A list including the output of the combineModels function.
+
+* models
+
+A list of prediction models for which the weights will be found.
+
+* newdata
+
+A data frame including values for the predictors.
+
+* method
+
+A string indicating whether a sigmoid function (i.e., 'logistic') or a weighted average (i.e., 'combination') is used.
