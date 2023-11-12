@@ -6,29 +6,38 @@ The combineModels function uses a gradient descent algorithm to find a set of we
 ### Arguments
 
 * models
+
 A list of prediction models for which the weights will be found
 
 * outcome
+
 A vector including the values for the outcome.
 
 * predictors
+
 A data frame including the values for the predictors.
 
 * learning_rate
+
 A value indicating the size of the steps taken by the gradient descent algorithm. Default is 0.01.
  = 0.01
 
 * threshold
+
 A value indicating the threshold used to evaluate whether the gradient descent algorithm can stop. Default is 0.001.
 
 * maxiter
+
 A value indicating the maximum number of iterations after which the the gradient descent algorithm stops. Default is 1500.
 
 * thetas
+
 A vector of values the gradient descent algorithm starts with as weights. Default is NULL.
 
 * bias
+
 A value the gradient descent algorithm starts with as bias.
 
 * method
+
 A string ('logistic' or 'combination'), indicating whether a bias should be included in the models (i.e., 'logistic') or not (i.e.,'combination')
