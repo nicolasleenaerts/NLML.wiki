@@ -2,10 +2,8 @@ Looking for information on how you can use the scripts? Well you can find that i
 
 ## Table of contents
 
-1. [Preprocessing]
+1. [Preprocessing](https://github.com/mikojeske/NLML/wiki/Preprocessing)
 
 2. [Elastic Net](https://github.com/mikojeske/NLML/wiki/Elastic-Net-Wrappers)
 
 3. [Ensemble Learning](https://github.com/mikojeske/NLML/wiki/Ensemble-Learning)
-
-4. []
