@@ -52,12 +52,12 @@ The function returns a list. At the first depth level, a number of split data se
 
 For example:
 
-* data_preprocessed[[2]] is the second split dataset from a k-fold split.
+* `data_preprocessed[[2]]` is the second split dataset from a k-fold split.
 
-* data_preprocessed[[2]][1] is the outcome of the training set
+* `data_preprocessed[[2]][1]` is the outcome of the training set
 
-* data_preprocessed[[2]][2] is the outcome of the test set
+* `data_preprocessed[[2]][2]` is the outcome of the test set
 
-* data_preprocessed[[2]][3] are the predictors of the training set
+* `data_preprocessed[[2]][3]` are the predictors of the training set
 
-* data_preprocessed[[2]][4] are the predictors of the test set
+* `data_preprocessed[[2]][4]` are the predictors of the test set
