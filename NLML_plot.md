@@ -40,3 +40,12 @@ A sting which will be used to label the y-axis. The default is 'Estimate'.
 * gradient_values
 
 A vector which is used to set certain values to the color gradient. The default is c(-1.5,-1,-0.5,0,0.25,0.5,0.75,1,1.5,2,2.5).
+
+## Example
+\
+`setwd('/User/test/NLML')` \
+`results_estimates <- read.xlsx('elastic_net_results_pooled.xlsx')[,6:14] # Make a dataframe that only includes the estimates` \
+`plot_all_predictors <- NLML_plot(results_estimates,percentile=0,title='Outcome')` \
+`plot_top_10_predictors <- NLML_plot(results_estimates,percentile=0.90,title='Outcome')` \
+`plot_no_range <- NLML_plot(results_estimates,percentile=0.90,range=F,title='Outcome')` \
+`plot_other_xlim <- NLML_plot(results_estimates,xlim=c(-1,1),title='Outcome')`
