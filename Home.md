@@ -12,4 +12,6 @@ Looking for information on how you can use the scripts? Well you can find that i
 
 4. [Null models](https://github.com/mikojeske/NLML/wiki/Null-models)
 
-5. [Example papers](https://github.com/mikojeske/NLML/wiki/Example-papers)
+5. [Plots](https://github.com/mikojeske/NLML/wiki/NLML_plot)
+
+6. [Example papers](https://github.com/mikojeske/NLML/wiki/Example-papers)
