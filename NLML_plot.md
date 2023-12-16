@@ -1,7 +1,8 @@
 The NLML_plot function allows you to make a plot which uses the results from the elastic net wrappers to show the estimates of a certain percentage of top predictors or all predictors. The function displays the mean estimate for a predictor, as well as the estimates within a 95% range around the mean.   
 
-The function was originally based on the Tidy Tuesday plot of Liam Bailey: https://github.com/LiamDBailey/TidyTuesday/blob/1a881c7e191bccc3ee178f3ca375b914f68acb59/plots/2022/Week33.png
+Though the function was created to work with the output of the wrappers, it can still make a plot with any dataframe that consists of columns with numeric values.
 
+The function was originally based on the Tidy Tuesday plot of Liam Bailey: https://github.com/LiamDBailey/TidyTuesday/blob/1a881c7e191bccc3ee178f3ca375b914f68acb59/plots/2022/Week33.png
 
 ## Arguments
 
