@@ -89,3 +89,7 @@ A number defining the lower end of the predictions for continuous outcomes.
 * pred_max
 
 A number specifying the upper end of the predictions for continuous outcomes.
+
+* prefer_sensitivity
+
+A logical identifying whether a higher sensitivity or specificity should be preferred when multiple cut-offs result in the same AUC.
